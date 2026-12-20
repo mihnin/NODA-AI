@@ -1,0 +1,15 @@
+# This portfolio is deliberately limited to documentation, prototype and media.
+*
+!*/
+!.gitignore
+!README.md
+!README.ru.md
+!architecture/*.md
+!architecture/*.svg
+!design/*.json
+!design/*.html
+!design/*.png
+!design/*.svg
+!design/screens/*.svg
+!media/*.srt
+!media/*-Short-*.mp4

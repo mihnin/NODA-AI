@@ -1,0 +1,82 @@
+1
+00:00:00,400 --> 00:00:03,508
+NODA organises a meeting in three steps.
+
+2
+00:00:03,508 --> 00:00:05,218
+First give it context.
+
+3
+00:00:05,218 --> 00:00:07,393
+Then record or upload audio.
+
+4
+00:00:07,393 --> 00:00:11,900
+In Results, review the transcript and turn it into a
+memo.
+
+5
+00:00:13,100 --> 00:00:15,971
+Turn on Quick Notes and use the pencil.
+
+6
+00:00:15,971 --> 00:00:21,271
+For this design review, enter Emma and Ben and
+flag the Friday decision.
+
+7
+00:00:21,271 --> 00:00:23,700
+The check mark confirms the note.
+
+8
+00:00:24,900 --> 00:00:30,427
+Choose Record to start a new recording, or
+Upload to use an existing file.
+
+9
+00:00:30,427 --> 00:00:33,863
+The timer and waveform show the current state.
+
+10
+00:00:33,863 --> 00:00:35,879
+Pause and resume as needed.
+
+11
+00:00:35,879 --> 00:00:38,867
+Finish and Transcribe starts processing.
+
+12
+00:00:40,067 --> 00:00:42,484
+Read the preview before exporting.
+
+13
+00:00:42,484 --> 00:00:45,471
+Here, two tasks have owners and due dates.
+
+14
+00:00:45,471 --> 00:00:47,889
+The Friday decision is still open.
+
+15
+00:00:47,889 --> 00:00:50,876
+Check the attendees, date and time against
+
+16
+00:00:50,876 --> 00:00:53,933
+the source if those details were mentioned.
+
+17
+00:00:55,133 --> 00:00:58,129
+Expand Infographic and select Generate Plan.
+
+18
+00:00:58,129 --> 00:01:00,715
+Check the order of the main points and
+
+19
+00:01:00,715 --> 00:01:03,302
+edit the plan before making the image.
+
+20
+00:01:03,302 --> 00:01:06,433
+The plan and final image have separate prices.

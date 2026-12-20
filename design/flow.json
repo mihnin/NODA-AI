@@ -1,0 +1,370 @@
+[
+  {
+    "slug": "meeting",
+    "title": "Prepare your meeting",
+    "hint": "Open Quick Notes, or press the red button for a simulated recording.",
+    "links": [
+      [
+        328,
+        7,
+        48,
+        48,
+        6,
+        "Brand Style"
+      ],
+      [
+        145,
+        68,
+        100,
+        73,
+        2,
+        "Recording"
+      ],
+      [
+        284,
+        68,
+        100,
+        73,
+        4,
+        "Results"
+      ],
+      [
+        16,
+        644,
+        358,
+        71,
+        1,
+        "Add notes"
+      ],
+      [
+        100,
+        744,
+        73,
+        73,
+        2,
+        "Record"
+      ],
+      [
+        219,
+        744,
+        80,
+        73,
+        7,
+        "Guide"
+      ]
+    ],
+    "file": "screens/01-meeting.svg"
+  },
+  {
+    "slug": "context",
+    "title": "Quick Notes",
+    "hint": "A short brief sets the agenda. Continue with the record control.",
+    "links": [
+      [
+        328,
+        7,
+        48,
+        48,
+        6,
+        "Brand Style"
+      ],
+      [
+        6,
+        68,
+        100,
+        73,
+        0,
+        "Context"
+      ],
+      [
+        145,
+        68,
+        100,
+        73,
+        2,
+        "Recording"
+      ],
+      [
+        284,
+        68,
+        100,
+        73,
+        4,
+        "Results"
+      ],
+      [
+        100,
+        744,
+        73,
+        73,
+        2,
+        "Record"
+      ],
+      [
+        219,
+        744,
+        80,
+        73,
+        7,
+        "Guide"
+      ]
+    ],
+    "file": "screens/02-context.svg"
+  },
+  {
+    "slug": "recording",
+    "title": "Recording",
+    "hint": "Finish the example to open its transcript. No microphone or cloud service is used.",
+    "links": [
+      [
+        9,
+        16,
+        61,
+        47,
+        0,
+        "Cancel"
+      ],
+      [
+        84,
+        744,
+        290,
+        54,
+        3,
+        "Finish & Transcribe   →"
+      ]
+    ],
+    "file": "screens/03-recording.svg"
+  },
+  {
+    "slug": "transcript",
+    "title": "Transcript",
+    "hint": "Read the example, then select Generate Protocol to see the meeting notes.",
+    "links": [
+      [
+        8,
+        5,
+        62,
+        54,
+        0,
+        "Go back"
+      ],
+      [
+        325,
+        5,
+        56,
+        54,
+        7,
+        "Open help"
+      ],
+      [
+        16,
+        270,
+        358,
+        54,
+        4,
+        "✦   Generate Protocol"
+      ]
+    ],
+    "file": "screens/04-transcript.svg"
+  },
+  {
+    "slug": "protocol",
+    "title": "Meeting memo",
+    "hint": "Open Infographic or Generate Audio to see how a memo becomes an export.",
+    "links": [
+      [
+        8,
+        5,
+        62,
+        54,
+        0,
+        "Go back"
+      ],
+      [
+        325,
+        5,
+        56,
+        54,
+        7,
+        "Open help"
+      ],
+      [
+        16,
+        630,
+        358,
+        54,
+        5,
+        "Infographic"
+      ],
+      [
+        16,
+        692,
+        358,
+        54,
+        5,
+        "Generate Audio"
+      ],
+      [
+        16,
+        754,
+        358,
+        54,
+        5,
+        "Create Video (MP4)"
+      ]
+    ],
+    "file": "screens/05-protocol.svg"
+  },
+  {
+    "slug": "exports",
+    "title": "Audio and video",
+    "hint": "The script preview keeps the speaker format next to the source. Open Brand Style to inspect the export palette.",
+    "links": [
+      [
+        8,
+        5,
+        62,
+        54,
+        4,
+        "Go back"
+      ],
+      [
+        325,
+        5,
+        56,
+        54,
+        7,
+        "Open help"
+      ],
+      [
+        16,
+        608,
+        358,
+        54,
+        3,
+        "Transcript"
+      ],
+      [
+        16,
+        737,
+        358,
+        54,
+        6,
+        "Brand Style"
+      ]
+    ],
+    "file": "screens/06-exports.svg"
+  },
+  {
+    "slug": "brand",
+    "title": "Brand Style",
+    "hint": "Preview the export palette for a fictional company. Use the back arrow to return to the meeting.",
+    "links": [
+      [
+        8,
+        5,
+        62,
+        54,
+        0,
+        "Go back"
+      ],
+      [
+        325,
+        5,
+        56,
+        54,
+        7,
+        "Open help"
+      ],
+      [
+        16,
+        750,
+        358,
+        54,
+        0,
+        "Save"
+      ]
+    ],
+    "file": "screens/07-brand.svg"
+  },
+  {
+    "slug": "help",
+    "title": "Help",
+    "hint": "Explore the help topics, then return to the first screen.",
+    "links": [
+      [
+        8,
+        5,
+        62,
+        54,
+        0,
+        "Go back"
+      ],
+      [
+        16,
+        281,
+        358,
+        54,
+        0,
+        "Prepare"
+      ],
+      [
+        16,
+        344,
+        358,
+        54,
+        1,
+        "Add notes"
+      ],
+      [
+        16,
+        407,
+        358,
+        54,
+        2,
+        "Record"
+      ],
+      [
+        16,
+        470,
+        358,
+        54,
+        3,
+        "Transcript"
+      ],
+      [
+        16,
+        533,
+        358,
+        54,
+        4,
+        "Results"
+      ],
+      [
+        16,
+        596,
+        358,
+        54,
+        5,
+        "Audio and video"
+      ],
+      [
+        16,
+        659,
+        358,
+        54,
+        6,
+        "Brand Style"
+      ],
+      [
+        16,
+        740,
+        358,
+        54,
+        0,
+        "Back to NODA"
+      ]
+    ],
+    "file": "screens/08-help.svg"
+  }
+]
